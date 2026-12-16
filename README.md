@@ -2,7 +2,7 @@
 
 Design software architecture that stays changeable. Use when starting systems, splitting services, choosing patterns or untangling coupled code. Covers boundaries around business capabilities, not technical layers alone; dependencies point one way; cycles are future incidents; start modular monolith. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/architecture
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -23,11 +21,11 @@ Architecture is decisions that are expensive to reverse. Spend thought there, sp
 
 1. Boundaries around business capabilities, not technical layers alone.
 2. Dependencies point one way.
-3. cycles are future incidents.
+3. Cycles are future incidents.
 4. Start modular monolith.
-5. split services when scale or teams force it.
+5. Split services when scale or teams force it.
 6. Interfaces small and explicit.
-7. data ownership per module.
+7. Data ownership per module.
 8. Record architecture decisions with alternatives and revisit triggers.
 
 ## Rules
@@ -49,7 +47,7 @@ Use architecture when starting systems, splitting services, choosing patterns or
 
 **Who:** Anyone doing this work with an AI agent, especially when starting systems, splitting services, choosing patterns or untangling coupled code, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 16 method steps below in order, starting with: Boundaries around business capabilities, not technical layers alone. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Boundaries around business capabilities, not technical layers alone. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when starting systems, splitting services, choosing patterns or untangling coupled code. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -70,34 +68,33 @@ Read it top to bottom. Each box in architecture must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are starting systems, splitting services, choosing patterns or untangling coupled code. A careful run:
 
-1. Boundaries around business capabilities, not technical layers alone.
-2. Dependencies point one way.
-3. cycles are future incidents.
-4. Start modular monolith.
-5. split services when scale or teams force it.
-6. Interfaces small and explicit.
-7. data ownership per module.
-8. Record architecture decisions with alternatives and revisit triggers.
+1. Boundaries around business capabilities, not technical layers alone.. Evidence noted before moving on.
+2. Dependencies point one way.. Evidence noted before moving on.
+3. Cycles are future incidents.. Evidence noted before moving on.
+4. Start modular monolith.. Evidence noted before moving on.
+5. Split services when scale or teams force it.. Evidence noted before moving on.
+6. Interfaces small and explicit.. Evidence noted before moving on.
+7. Data ownership per module.. Evidence noted before moving on.
 
 The output is the architecture result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Microservices for a team of one is distributed self-harm.
-- Patterns serve problems, not resumes.
-- Teach the reflex: boundaries, one-way deps, decisions recorded.
+- Ignoring this rule: microservices for a team of one is distributed self-harm.
+- Ignoring this rule: patterns serve problems, not resumes.
+- Ignoring this rule: teach the reflex: boundaries, one-way deps, decisions recorded.
 
 ## Finish checklist
 
 - [ ] Boundaries around business capabilities no
 - [ ] Dependencies point one way
-- [ ] cycles are future incidents
+- [ ] Cycles are future incidents
 - [ ] Start modular monolith
-- [ ] split services when scale or teams force i
+- [ ] Split services when scale or teams force i
 - [ ] Interfaces small and explicit
-- [ ] data ownership per module
+- [ ] Data ownership per module
 - [ ] Record architecture decisions with alterna
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
@@ -107,13 +104,13 @@ The output is the architecture result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 16. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 19. Description length: 514 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 11. Description length: 513 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for architecture: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -138,9 +135,9 @@ You get at the end: the architecture work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Microservices for a team of one is distributed self-harm.
-- Patterns serve problems, not resumes.
-- Teach the reflex: boundaries, one-way deps, decisions recorded.
+- Rushing past step 1 (boundaries around business capabilities, not technical layers alone.) because the output already looks finished.
+- Rushing past step 2 (dependencies point one way.) because the output already looks finished.
+- Rushing past step 3 (cycles are future incidents.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -158,10 +155,6 @@ Stop before the damage spreads. For architecture, first protect what cannot be r
 
 Pair architecture with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
